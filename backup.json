@@ -29,9 +29,9 @@
       "openNewTab": true
     },
     {
-      "id": 1784828191949,
-      "name": "$25 Airline Allowance",
-      "text": "Transfer this concern to a CMS \n\n\n\"I understand you're inquiring about the $25 Airline Allowance credit. Since this is a card benefit rather than a travel reservation matter, it's managed directly by Cardmember Services. They have the appropriate access to review your account, verify eligibility, and assist with any reimbursement requests related to the benefit.\"\n\n\n\"$25 Airline Allowance INFO\"\n\nYou may get up to $25 back per round-trip award ticket for airline extras, as long as you used FlexPoints to book the ticket through the Rewards Center online or by phone.\n\n\n \nTo qualify:\n- You must use at least 10,000 FlexPoints per round-trip ticket\n- The extra purchase must be made on your travel dates\n- The purchase must be charged to your eligible FlexPerks card\n- The charge must be directly with the airline\n \nExamples of covered purchases:\n- Checked bag fees\n- In-flight food or drinks\n- Airline lounge membership\n \nPlease note:\n- If you used Real-Time Rewards to pay for airfare, this benefit does not apply\n- You need to call Cardmember Service within 90 days after travel to request the credit\n- If approved, the credit will show on your account within 4 to 6 weeks\n- Your account must be open and in good standing\n\n\n\nlinks:\n  https://rewards.usbank.com/benefits/card/FlexPerksTravelBenefits/faqs\n\n  https://rewards.usbank.com/benefits/card/FlexPerksTravelBenefits/faqs#airline-allowance\n\n\n",
+      "id": 1796500293309,
+      "name": "Whitelisting suggested Spiel",
+      "text": "1 >>>>>I tried several times to confirm your reservation, but I kept receiving the same error. The next step is to escalate this to our back-office team so they can identify what is causing the issue and fix it.\n\nOnce the issue has been resolved, someone from our department will call you and let you know when you can try booking again. Please allow up to 24 hours for the investigation. <<<<<\n\n\n\n\n2 >>>>> I tried to confirm your reservation several times, but the system is showing the same error. I’ll need to send this to our back-office team so they can check what is causing the problem and fix it.\n\nOnce it is fixed, someone from our department will call you so you can try booking again. This may take up to 24 hours. <<<<<\n\n\n3 >>>>> I tried a few times to confirm your reservation, but I’m still getting the same error. Because of this, I’ll need to escalate the issue to our back-office team. They will investigate the cause and work on fixing it.\n\nOnce everything is fixed, someone from our department will call you to let you know that you may try booking again. The process can take up to 24 hours. <<<<<\n\n\n\n",
       "link": "",
       "openNewTab": false
     },
@@ -39,6 +39,13 @@
       "id": 1784828973841,
       "name": "Priority Pass Lounges",
       "text": "Per Quality \"QA\" we are not allowed to Transfer member directly to Priority Pass.\n• we can only provide the # 1800-352-2834 \n• or if Pax wanted to be transferred,  -transfer Pax to CMS then ask CMS to transfer them.\n\n\nWhat is  Priority Pass\n***Priority Pass is a membership program that lets you enter participating airport lounges while waiting for your flight. You must register first to receive your digital membership card, which you’ll present at the lounge with your boarding pass.\n\nI’m not in a position to discuss the full details of the program, so it would be best to speak directly with Priority Pass. I can provide their phone number for you.***\n\n\nGuide **How to Access Priority Pass Lounges (U.S. Bank Altitude Connect)**\n\n•1) Register your Priority Pass account\nOpen this registration link: https://prioritypass.com/usbankaltitudeconnect\nFollow the on-screen prompts.\nEnter the required card information and personal information.\nCreate your User ID and Password.\n\nImportant: Save these details (you’ll need them to log in later).\n\n•2) Log in after registration\nAfter your account is successfully created.\nGo back and log in again using the User ID and Password you created.\n\n•3) Get your unique digital membership card\nOnce logged in, go inside your account dashboard.\nYou will see a unique digital Priority Pass card (your membership card).\nUse this digital card to access eligible lounges.\n\n•4) Using the lounge (quick steps)\n\nWhen you arrive at the lounge:\nPresent your Priority Pass digital card from your account, and\nBe ready with your boarding pass (and ID if requested).\n\nFor questions about lounge access, eligibility, or benefits, advise the cardmember to call:\n1-800-352-2834ext to change this.",
+      "link": "",
+      "openNewTab": false
+    },
+    {
+      "id": 1784828191949,
+      "name": "$25 Airline Allowance",
+      "text": "Transfer this concern to a CMS \n\n\n\"I understand you're inquiring about the $25 Airline Allowance credit. Since this is a card benefit rather than a travel reservation matter, it's managed directly by Cardmember Services. They have the appropriate access to review your account, verify eligibility, and assist with any reimbursement requests related to the benefit.\"\n\n\n\"$25 Airline Allowance INFO\"\n\nYou may get up to $25 back per round-trip award ticket for airline extras, as long as you used FlexPoints to book the ticket through the Rewards Center online or by phone.\n\n\n \nTo qualify:\n- You must use at least 10,000 FlexPoints per round-trip ticket\n- The extra purchase must be made on your travel dates\n- The purchase must be charged to your eligible FlexPerks card\n- The charge must be directly with the airline\n \nExamples of covered purchases:\n- Checked bag fees\n- In-flight food or drinks\n- Airline lounge membership\n \nPlease note:\n- If you used Real-Time Rewards to pay for airfare, this benefit does not apply\n- You need to call Cardmember Service within 90 days after travel to request the credit\n- If approved, the credit will show on your account within 4 to 6 weeks\n- Your account must be open and in good standing\n\n\n\nlinks:\n  https://rewards.usbank.com/benefits/card/FlexPerksTravelBenefits/faqs\n\n  https://rewards.usbank.com/benefits/card/FlexPerksTravelBenefits/faqs#airline-allowance\n\n\n",
       "link": "",
       "openNewTab": false
     },
@@ -155,6 +162,6 @@
     "username": "1234567899",
     "password": "1234567899"
   },
-  "exportedAt": "2026-12-05T03:02:38.987Z",
+  "exportedAt": "2026-12-05T19:58:13.708Z",
   "note": "Rename this exported file to backup.json and upload it to GitHub root to update everyone."
 }
